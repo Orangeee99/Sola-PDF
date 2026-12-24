@@ -1,0 +1,30 @@
+{
+  "schema": 1,
+  "product": "SolaPDF",
+  "version": "0.1.2",
+  "tag": "v0.1.2",
+  "published": "2026-12-24",
+  "page": "https://github.com/Orangeee99/Sola-PDF/releases/tag/v0.1.2",
+  "notes": "Sola PDF V0.1.2 正式版（原「阅记PDF」全新升级品牌）\n\n- 原「阅记PDF」用户升级后，原有设置、最近打开记录、阅读进度、笔记本、文档笔记、签名与图章将自动迁移。\n- 支持传统与简洁悬浮双布局、纯净阅读、页外集中便签、Markdown 文档笔记（支持独立弹窗与页码跳回）、自定义签名与图章写入正文。\n- 全面修复发行前稳定性、主题配色一致性、数字签名增量保存、快捷键绑定与只读目录兼容性问题。",
+  "assets": {
+    "setup": {
+      "name": "SolaPDF-0.1.2-setup.exe",
+      "size": 23052397,
+      "sha256": "287b658a59eedf93754b493438e2536af6f471bffb41fe87a8db71f891a21829",
+      "urls": [
+        "https://gitee.com/O-Orangeee/sola-pdf/releases/download/v0.1.2/SolaPDF-0.1.2-setup.exe",
+        "https://github.com/Orangeee99/Sola-PDF/releases/download/v0.1.2/SolaPDF-0.1.2-setup.exe"
+      ]
+    },
+    "portable": {
+      "name": "SolaPDF-0.1.2-portable-x64.zip",
+      "size": 28215924,
+      "sha256": "a7890694824c8159953266c5eea4a402b4dfd3d41d98c927635fa1c124e5e558",
+      "urls": [
+        "https://gitee.com/O-Orangeee/sola-pdf/releases/download/v0.1.2/SolaPDF-0.1.2-portable-x64.zip",
+        "https://github.com/Orangeee99/Sola-PDF/releases/download/v0.1.2/SolaPDF-0.1.2-portable-x64.zip"
+      ]
+    }
+  },
+  "mirrors": []
+}
