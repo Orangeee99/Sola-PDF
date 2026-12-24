@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Sola PDF — 轻量本地 PDF 阅读、批注与文档笔记工具</title>
+  <style>
+    :root { --bg:#faf8f4; --card:#ffffff; --text:#1f1d1a; --muted:#5c5852; --accent:#1e5c4e; --accent-hover:#16463b; --border:#e6e1d8; }
+    @media (prefers-color-scheme: dark) {
+      :root { --bg:#191816; --card:#22201d; --text:#f3efe8; --muted:#b3aca2; --accent:#d7b896; --accent-hover:#e5cba8; --border:#35312c; }
+    }
+    * { box-sizing:border-box; margin:0; padding:0; }
+    body { font-family:-apple-system,BlinkMacSystemFont,"Segoe UI","Microsoft YaHei UI",sans-serif; background:var(--bg); color:var(--text); line-height:1.65; }
+    .wrap { max-width:920px; margin:0 auto; padding:56px 24px 72px; }
+    .badge { display:inline-block; padding:4px 12px; border-radius:999px; font-size:13px; border:1px solid var(--border); color:var(--muted); margin-bottom:16px; }
+    h1 { font-size:40px; letter-spacing:-0.02em; margin-bottom:12px; }
+    .lead { font-size:18px; color:var(--muted); max-width:680px; margin-bottom:28px; }
+    .actions { display:flex; flex-wrap:wrap; gap:12px; margin-bottom:44px; }
+    .btn { display:inline-block; padding:12px 22px; border-radius:10px; text-decoration:none; font-weight:600; font-size:15px; transition:background .15s; }
+    .btn-primary { background:var(--accent); color:#fff; }
+    @media (prefers-color-scheme: dark) { .btn-primary { color:#1c1917; } }
+    .btn-primary:hover { background:var(--accent-hover); }
+    .btn-secondary { background:var(--card); color:var(--text); border:1px solid var(--border); }
+    .grid { display:grid; grid-template-columns:repeat(auto-fit,minmax(250px,1fr)); gap:16px; margin-bottom:44px; }
+    .card { background:var(--card); border:1px solid var(--border); border-radius:14px; padding:20px; }
+    .card h3 { font-size:16px; margin-bottom:8px; }
+    .card p { font-size:14px; color:var(--muted); }
+    .note { background:var(--card); border-left:4px solid var(--accent); border-radius:8px; padding:16px 20px; margin-bottom:36px; font-size:14px; color:var(--muted); }
+    footer { font-size:13px; color:var(--muted); border-top:1px solid var(--border); padding-top:20px; display:flex; flex-wrap:wrap; justify-content:space-between; gap:12px; }
+    footer a { color:var(--accent); text-decoration:none; }
+  </style>
+</head>
+<body>
+  <main class="wrap">
+    <span class="badge">Windows x64 · V0.1.2 · AGPL-3.0 开源</span>
+    <h1>Sola PDF</h1>
+    <p class="lead">原「阅记PDF」全新升级品牌。专注于本地高速阅读、批注与页外便签、Markdown 文档笔记以及 PDF 正文编辑与页面整理。</p>
+    <div class="actions">
+      <a class="btn btn-primary" href="https://github.com/Orangeee99/Sola-PDF/releases/latest">从 GitHub 下载最新发行版</a>
+      <a class="btn btn-secondary" href="https://gitee.com/O-Orangeee/sola-pdf/releases">从 Gitee 国内镜像下载</a>
+      <a class="btn btn-secondary" href="https://github.com/Orangeee99/Sola-PDF">查看源代码</a>
+    </div>
+    <div class="note">
+      <strong>原「阅记PDF」老用户平滑迁移：</strong>安装或运行 Sola PDF V0.1.2 后，原有设置、最近打开记录、阅读进度、笔记本、文档笔记、自定义签名与图章均会自动迁移，无需手动搬运。
+    </div>
+    <section class="grid">
+      <div class="card"><h3>传统与简洁双布局</h3><p>支持经典工具栏与悬浮简洁布局、纯净阅读、双页分屏、节气/暖色/暗色及自定义主题。</p></div>
+      <div class="card"><h3>批注与页外集中便签</h3><p>选文即标高亮、下划线与删除线，支持页外连线便签、按页/类型/颜色筛选与独立批注管理。</p></div>
+      <div class="card"><h3>Markdown 文档笔记</h3><p>支持侧栏停靠与独立副屏窗口，摘录选中文字并一键点击页码跳回原文位置。</p></div>
+      <div class="card"><h3>正文编辑与签署整理</h3><p>支持段落编辑、手写/图片签名与自定义图章写入正文、页面重排、合并拆分、涂黑与表单填写。</p></div>
+    </section>
+    <footer>
+      <span>© Sola PDF · 基于 LumenPDF 与 MuPDF 1.28.4，遵循 AGPL-3.0-or-later 开源许可</span>
+      <span><a href="https://github.com/Orangeee99/Sola-PDF">GitHub</a> · <a href="https://gitee.com/O-Orangeee/sola-pdf">Gitee</a></span>
+    </footer>
+  </main>
+</body>
+</html>
