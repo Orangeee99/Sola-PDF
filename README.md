@@ -12,24 +12,22 @@
 
 [立即下载 V0.1.3](https://github.com/Orangeee99/Sola-PDF/releases/latest) · [官网主页](https://orangeee99.github.io/Sola-PDF/) · [Gitee 国内镜像](https://gitee.com/O-Orangeee/sola-pdf/releases) · [更新日志](https://github.com/Orangeee99/Sola-PDF/releases/tag/v0.1.3)
 
-<br/>
-
-<img src="docs/images/hero-annotation.png" alt="Sola PDF 阅读、目录与页外便签批注" width="96%" />
-
-*左侧多级目录 · 多样化专业批注 · 右侧页外集中便签与精准彩色引线 · 温暖护眼阅读体验*
-
 </div>
+
+![Sola PDF 阅读、目录与页外便签批注](docs/images/hero-annotation.png)
+
+> 左侧多级目录 · 多样化专业批注 · 右侧页外集中便签与精准彩色引线 · 温暖护眼阅读体验
 
 ---
 
-## Sola PDF
+## 为什么选择 Sola PDF？
 
-**Sola PDF**（原「阅记PDF」）采用原生 **C++20 + Direct2D (LUMENUI) + MuPDF 1.28.4** 打造，将 **PDF 深度阅读、PDF 编辑整理、国标 OFD 预览与所见即所得 Markdown 笔记** 融为一体：
+市面上的 PDF 工具要么臃肿弹窗、动辄收费订阅，要么只管“看”不管“记”。**Sola PDF**（原「阅记PDF」）采用原生 **C++20 + Direct2D (LUMENUI) + MuPDF 1.28.4** 打造，将 **PDF 深度阅读、国标 OFD 预览、PDF 编辑整理与所见即所得 Markdown 笔记** 融为一体：
 
 | 核心优势 | 具体体验 |
 | :--- | :--- |
 | **极速轻快 · 纯原生架构** | 安装包仅约 **25 MB**，冷启动极快、大文档秒开，告别 Electron 内存占用与启动卡顿。 |
-| **100% 本地 · 零广告零订阅** | 无需登录、无广告弹窗、无云端上传，所有 PDF、批注、笔记与签名完全保存在本地磁盘。 |
+| **100% 本地 · 零广告零订阅** | 不强制登录、无广告弹窗、无云端上传，所有 PDF、批注、笔记与签名完全保存在本地磁盘。 |
 | **阅读 × 笔记无缝联动** | 内置 **Milkdown (Crepe)** 所见即所得 Markdown 编辑器，支持公式、流程图、大纲目录与 `[第 N 页]` 一键回跳原文。 |
 | **页外便签 · 审阅一目了然** | 所有高亮、删除线、便签与手绘注释自动汇总到页面右侧边缘并用彩色引线精准指向原文，告别遮挡正文。 |
 | **同文件拆分对照** | 同一份合同、论文或教材支持左右分屏独立滚动与缩放，一边看正文条款、一边查附录索引。 |
@@ -46,9 +44,7 @@
 - **页码双向锚点**：一键插入 `[第 N 页]` 胶囊，点击即可瞬时跳回对应的 PDF 页面。
 - **为阅读优化的细节**：支持拖动笔记栏至最多**屏幕一半宽度**、点击顶部「大纲」快速跳转笔记章节、底部单行自适应工具栏，并可在「设置 → 扩展」自定义正文/标题字号与 PDF 嵌入笔记缩放比例。
 
-<div align="center">
-  <img src="docs/images/feature-notes.png" alt="Sola PDF 文档笔记：右侧停靠与悬浮卡片" width="96%" />
-</div>
+![Sola PDF 文档笔记：右侧停靠与悬浮卡片](docs/images/feature-notes.png)
 
 ---
 
@@ -58,9 +54,7 @@
 - 支持在主页「笔记本」中一键新建或打开独立 `.md` 文件，与 PDF 标签页同窗管理、同屏对照。
 - 底部居中自适应编辑工具栏（最左「大纲」、最右「添加到笔记本」），右下角一键切换纯文本「源码模式」，并支持在设置中自由定制工具栏位置与显示按钮。
 
-<div align="center">
-  <img src="docs/images/feature-markdown.png" alt="Sola PDF 内置 Milkdown Markdown 编辑器" width="96%" />
-</div>
+![Sola PDF 内置 Milkdown Markdown 编辑器](docs/images/feature-markdown.png)
 
 ---
 
@@ -68,9 +62,7 @@
 
 读长合同、学术论文、工程规范或教材时，无需反复来回翻页——一键开启**同文件拆分视图**，左右两栏独立翻页与缩放（也支持两个不同文件同屏对照）。
 
-<div align="center">
-  <img src="docs/images/feature-split-compare.png" alt="Sola PDF 同文件拆分对照视图" width="96%" />
-</div>
+![Sola PDF 同文件拆分对照视图](docs/images/feature-split-compare.png)
 
 ---
 
@@ -81,9 +73,7 @@
 - **签署与处理**：自定义手写/文字/图片签名与图章写入正文、表单填写、敏感内容涂黑、AES-256 加密与去密、合并/拆分/压缩与导出高清图片。
 - **页面网格总览**：多页缩略图矩阵一目了然，支持拖拽重排、批量旋转、插入空白页/PDF、提取与删除选中页。
 
-<div align="center">
-  <img src="docs/images/feature-pdf-edit.png" alt="Sola PDF 正文段落编辑与页面网格整理" width="96%" />
-</div>
+![Sola PDF 正文段落编辑与页面网格整理](docs/images/feature-pdf-edit.png)
 
 ---
 
@@ -93,9 +83,7 @@
 - **最近打开**：视觉封面墙直观呈现近期文档与页数进度，支持固定常用文档与即时筛选。
 - **本地笔记本**：按项目/学科分组与标签管理 PDF 和 `.md` 文件，支持一键归档副本到笔记本文件夹；移出笔记本时可安全同步清理库内副本，绝不误删外部原文件。
 
-<div align="center">
-  <img src="docs/images/feature-home-notebook.png" alt="Sola PDF 主页笔记本与最近打开封面墙" width="96%" />
-</div>
+![Sola PDF 主页笔记本与最近打开封面墙](docs/images/feature-home-notebook.png)
 
 ---
 
