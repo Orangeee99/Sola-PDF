@@ -1,28 +1,28 @@
 {
   "schema": 1,
   "product": "SolaPDF",
-  "version": "0.1.2",
-  "tag": "v0.1.2",
-  "published": "2026-12-24",
-  "page": "https://github.com/Orangeee99/Sola-PDF/releases/tag/v0.1.2",
-  "notes": "Sola PDF V0.1.2 正式版（原「阅记PDF」全新升级品牌）\n\n- 原「阅记PDF」用户升级后，原有设置、最近打开记录、阅读进度、笔记本、文档笔记、签名与图章将自动迁移。\n- 支持传统与简洁悬浮双布局、纯净阅读、页外集中便签、Markdown 文档笔记（支持独立弹窗与页码跳回）、自定义签名与图章写入正文。\n- 全面修复发行前稳定性、主题配色一致性、数字签名增量保存、快捷键绑定与只读目录兼容性问题。",
+  "version": "0.1.3",
+  "tag": "v0.1.3",
+  "published": "2026-12-31",
+  "page": "https://github.com/Orangeee99/Sola-PDF/releases/tag/v0.1.3",
+  "notes": "Sola PDF V0.1.3 正式版\n\n- **原生 OFD 只读阅读引擎**：开箱即看 OFD 电子发票与公文（矢量路径、中文字体映射、GM/T 0031 电子印章还原、目录大纲），支持一键「另存为 PDF」。\n- **内置 Milkdown (Crepe) 所见即所得 Markdown 编辑器**：默认随安装包与便携包内置，无需额外下载即可用于独立 `.md` 文档与 PDF「文档笔记」；支持字体颜色/背景高亮、表格、代码块、LaTeX 公式、Mermaid 流程图、`[第 N 页]` 一键回跳原文；采用共享 WebView2 环境与后台异步预热，大幅提升打开响应速度。\n- **文档笔记与排版体验全面升级**：PDF 笔记工具栏置底并随宽度动态展开/逐个折叠；「文档笔记」右侧新增「大纲」目录抽屉；支持拖动笔记栏至最多半屏宽度；「设置 → 扩展」新增正文/H1–H3 字号与 PDF 嵌入笔记缩放比例自定义，嵌入笔记默认更紧凑易读。\n- **独立 Markdown 与笔记本效率增强**：独立 Markdown 工具栏默认底部居中（最左「大纲」、最右「添加到笔记本」，右下角悬浮「源码模式」），支持自定义位置与按钮增减；首页笔记本工具栏合并为紧凑分组单行；选中 PDF 文字支持一键「添加书签」；移出笔记本可安全同步删除库内副本并保护外部原文件。\n- **稳定性与细节修复**：修复 Markdown 模式下「设置」置顶与「另存为」系统对话框被遮挡问题；修复悬浮/右侧停靠/独立窗口切换时笔记内容丢失；修复页外便签长文本溢出叠压问题。",
   "assets": {
     "setup": {
-      "name": "SolaPDF-0.1.2-setup.exe",
-      "size": 23052397,
-      "sha256": "287b658a59eedf93754b493438e2536af6f471bffb41fe87a8db71f891a21829",
+      "name": "SolaPDF-0.1.3-setup.exe",
+      "size": 26408341,
+      "sha256": "66b6626600d67c38fdad86b194477846d2a505e06ca8ca462f465e25baa9c602",
       "urls": [
-        "https://gitee.com/O-Orangeee/sola-pdf/releases/download/v0.1.2/SolaPDF-0.1.2-setup.exe",
-        "https://github.com/Orangeee99/Sola-PDF/releases/download/v0.1.2/SolaPDF-0.1.2-setup.exe"
+        "https://github.com/Orangeee99/Sola-PDF/releases/download/v0.1.3/SolaPDF-0.1.3-setup.exe",
+        "https://gitee.com/O-Orangeee/sola-pdf/releases/download/v0.1.3/SolaPDF-0.1.3-setup.exe"
       ]
     },
     "portable": {
-      "name": "SolaPDF-0.1.2-portable-x64.zip",
-      "size": 28215924,
-      "sha256": "a7890694824c8159953266c5eea4a402b4dfd3d41d98c927635fa1c124e5e558",
+      "name": "SolaPDF-0.1.3-portable-x64.zip",
+      "size": 32706262,
+      "sha256": "77b5f98426d5f5b413114259e7e3ac0f903dfd92c04906e46173cbcc9b5b4066",
       "urls": [
-        "https://gitee.com/O-Orangeee/sola-pdf/releases/download/v0.1.2/SolaPDF-0.1.2-portable-x64.zip",
-        "https://github.com/Orangeee99/Sola-PDF/releases/download/v0.1.2/SolaPDF-0.1.2-portable-x64.zip"
+        "https://github.com/Orangeee99/Sola-PDF/releases/download/v0.1.3/SolaPDF-0.1.3-portable-x64.zip",
+        "https://gitee.com/O-Orangeee/sola-pdf/releases/download/v0.1.3/SolaPDF-0.1.3-portable-x64.zip"
       ]
     }
   },
